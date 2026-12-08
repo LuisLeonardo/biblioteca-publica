@@ -1025,21 +1025,6 @@ function crearFichaMaterial(
             `
             : "";
 
-
-    const botonEliminar = `
-        <button
-            class="boton boton-eliminar"
-            type="button"
-            data-accion="eliminar"
-            data-id="${escapeHTML(
-                material.id
-            )}"
-        >
-            Eliminar
-        </button>
-    `;
-
-
     return `
         <article
             class="material-card ${
@@ -1094,29 +1079,6 @@ function crearFichaMaterial(
                 <div class="material-acciones">
 
                     ${botonDrive}
-
-
-                    <button
-                        class="boton boton-leido ${
-                            estaLeido
-                                ? "boton-leido-activo"
-                                : ""
-                        }"
-                        type="button"
-                        data-accion="leido"
-                        data-id="${escapeHTML(
-                            material.id
-                        )}"
-                    >
-                        ${
-                            estaLeido
-                                ? "Leído"
-                                : "Marcar como leído"
-                        }
-                    </button>
-
-
-                    ${botonEliminar}
 
                 </div>
 
