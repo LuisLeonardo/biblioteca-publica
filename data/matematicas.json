@@ -1,0 +1,200 @@
+[
+  {
+    "id": "grus-001",
+    "titulo": "Ciencia de datos desde cero: principios básicos con Python",
+    "autores": [
+      "Joel Grus"
+    ],
+    "editorial": "O'Reilly Media",
+    "anio": 2016,
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1wLVcgXQn-Id9uCAXFiK7phX_1CZUDTzC/view?usp=drive_link"
+  },
+  {
+    "id": "daniel-chichil-001",
+    "titulo": "Manual de matemáticas para el crédito, el ahorro y la inversión",
+    "autores": [
+      "Victoria Yolanda Daniel Chichil"
+    ],
+    "editorial": "",
+    "anio": "",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1-nvjc9-9N4L3ecp4ChZRz59xtumYryQX/view?usp=drive_link"
+  },
+  {
+    "id": "tan-001",
+    "titulo": "Matemáticas aplicadas",
+    "autores": [
+      "Soo Tang Tan"
+    ],
+    "editorial": "Cengage Learning",
+    "anio": 2012,
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1iNgeEGmVA-AKpHh1nJ-KudHPkV_g08V5/view?usp=drive_link"
+  },
+  {
+    "id": "garibaldi-oddi-azuaga-behnisch-aristimuno-001",
+    "titulo": "Modelos estadísticos en lenguaje R: edición ampliada",
+    "autores": [
+      "Lucas Alejandro Garibaldi",
+      "Facundo José Oddi",
+      "Gonzalo Daniel Azuaga",
+      "Aliosha Nicolás Behnisch",
+      "Francisco Javier Aristimuño"
+    ],
+    "editorial": "",
+    "anio": "",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1VUiVz6hACOYvogj26CcgoivRbFiuJE3M/view?usp=drive_link"
+  },
+  {
+    "id": "geometria-wentworth-smith",
+    "titulo": "Geometría",
+    "autores": [
+      "Wentworth",
+      "Smith"
+    ],
+    "editorial": "",
+    "anio": 1915,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "matematicas-algebra-lineal-unam-economia",
+    "titulo": "Matemáticas: álgebra lineal",
+    "autores": [
+      "Facultad de Economía, UNAM"
+    ],
+    "editorial": "UNAM",
+    "anio": 1980,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "geometria-analitica-diputacion-barcelona",
+    "titulo": "Geometría analítica",
+    "autores": [
+      "Escuela de Trabajo de la Diputación Provincial de Barcelona"
+    ],
+    "editorial": "",
+    "anio": 1957,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "reflexiones-finiseculares-matematicas-ciencias-sociales",
+    "titulo": "Reflexiones finiseculares: las matemáticas en las ciencias sociales",
+    "autores": [
+      "María Alejandro Carrillo"
+    ],
+    "editorial": "UAM",
+    "anio": 2000,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "introduccion-analisis-rn-baca-gutierrez",
+    "titulo": "Introducción al análisis de R^n",
+    "autores": [
+      "Gloria Idalia Baca",
+      "José de Jesús Gutiérrez"
+    ],
+    "editorial": "UAM",
+    "anio": 2015,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "econometria-basica-damodar-gujarati",
+    "titulo": "Econometría básica",
+    "autores": [
+      "Damodar Gujarati"
+    ],
+    "editorial": "McGraw-Hill",
+    "anio": 1986,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "estadistica-aplicada-negocios-economia-webster",
+    "titulo": "Estadística aplicada a los negocios y la economía",
+    "autores": [
+      "Allen L. Webster"
+    ],
+    "editorial": "McGraw-Hill",
+    "anio": 2001,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "matematicas-aplicadas-administracion-economia-budnick",
+    "titulo": "Matemáticas aplicadas para administración, economía y ciencias sociales",
+    "autores": [
+      "Frank S. Budnick"
+    ],
+    "editorial": "McGraw-Hill",
+    "anio": 1992,
+    "tipo": "fisico",
+    "linkDrive": ""
+  },
+  {
+    "id": "qyohxr-mwzn7zcz",
+    "disciplina": "matematicas",
+    "titulo": "Análisis econométrico",
+    "autores": [
+      "William H. Greene"
+    ],
+    "editorial": "Prentice Hall",
+    "anio": "",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1hLsdfYGcWggopnUtDLuJKz47KxcpsAEl/view?usp=drive_link"
+  },
+  {
+    "id": "txi1b2-mwzn97f5",
+    "disciplina": "matematicas",
+    "titulo": "Introducción al análisis de sistemas dinámicos (Segunda edición)",
+    "autores": [
+      "Gonzalo Edwards Guzmán"
+    ],
+    "editorial": "",
+    "anio": "2021",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1Xs4VqzP-Z7KF-yBnNAvEclhtF2dhu3fZ/view?usp=drive_link"
+  },
+  {
+    "id": "ah0ojg-mwznak2z",
+    "disciplina": "matematicas",
+    "titulo": "Learning Microeconometrics with R (2021)",
+    "autores": [
+      "Christopher P. Adams."
+    ],
+    "editorial": "Chapman & Hall/CRC",
+    "anio": "2021",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1RLybqat4n-3139p2biv9tADW78gQW8ys/view?usp=drive_link"
+  },
+  {
+    "id": "b2vtk4-mwznbyg1",
+    "disciplina": "matematicas",
+    "titulo": "Introducción a la econometría. Un enfoque moderno (Cuarta edición )",
+    "autores": [
+      "Jeffrey M. Wooldridge"
+    ],
+    "editorial": "Cengage Learning",
+    "anio": "2010",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1JYSFnwWSgy8-cwUR8ZMwCpmOUHGVn2bI/view?usp=drive_link"
+  },
+  {
+    "id": "6wemhp-mwzndjsv",
+    "disciplina": "matematicas",
+    "titulo": "Dominar la Econometría: El camino que va de la causa al efecto",
+    "autores": [
+      "Joshua D. Angrist\nJörn-Steffen Pischke"
+    ],
+    "editorial": "Antoni Bosch editor",
+    "anio": "2016",
+    "tipo": "digital",
+    "linkDrive": "https://drive.google.com/file/d/1-xmhJb1dSGMysD3A0z2-Re_7dRckfkqi/view?usp=drive_link"
+  }
+]
