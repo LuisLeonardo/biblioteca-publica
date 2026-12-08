@@ -1814,31 +1814,6 @@ function crearFichaRadar(
         );
 
 
-    const botonSeleccionar =
-        seleccionada
-            ? `
-                <button
-                    class="boton boton-seleccionado"
-                    type="button"
-                    disabled
-                >
-                    Pendiente
-                </button>
-            `
-            : `
-                <button
-                    class="boton boton-seleccionar"
-                    type="button"
-                    data-accion="radar-seleccionar"
-                    data-id="${escapeHTML(
-                        item.id
-                    )}"
-                >
-                    Seleccionar
-                </button>
-            `;
-
-
     const botonConsulta =
         url
             ? `
@@ -1946,8 +1921,6 @@ function crearFichaRadar(
                 <div class="material-acciones">
 
                     ${botonConsulta}
-
-                    ${botonSeleccionar}
 
                 </div>
 
